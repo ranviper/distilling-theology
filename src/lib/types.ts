@@ -9,7 +9,6 @@ export type SiteLinks = {
   spotify: string;
   youtube: string;
   patreon: string;
-  shop: string;
   facebook: string;
   instagram: string;
   x: string;

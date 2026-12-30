@@ -11,7 +11,6 @@ const names: { key: keyof SiteLinks; label: string }[] = [
   { key: "facebook", label: "Facebook" },
   { key: "x", label: "X" },
   { key: "patreon", label: "Patreon" },
-  { key: "shop", label: "Shop" },
   { key: "rss", label: "RSS" },
 ];
 

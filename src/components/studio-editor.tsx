@@ -8,7 +8,6 @@ const fields: { key: keyof SiteContent["links"]; label: string }[] = [
   { key: "spotify", label: "Spotify" },
   { key: "youtube", label: "YouTube" },
   { key: "patreon", label: "Patreon" },
-  { key: "shop", label: "Shop" },
   { key: "instagram", label: "Instagram" },
   { key: "facebook", label: "Facebook" },
   { key: "x", label: "X" },

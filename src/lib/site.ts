@@ -47,7 +47,6 @@ export const siteSchema = z.object({
     spotify: httpsUrl,
     youtube: httpsUrl,
     patreon: httpsUrl,
-    shop: httpsUrl,
     facebook: httpsUrl,
     instagram: httpsUrl,
     x: httpsUrl,

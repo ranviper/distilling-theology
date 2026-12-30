@@ -94,6 +94,7 @@ async function EpisodeBody({ params }: { params: Promise<Params> }) {
           alt=""
           width={288}
           height={288}
+          unoptimized
           className="size-28 object-cover sm:size-36"
         />
         <PlayButton episode={episode} label="Play from Buzzsprout" />

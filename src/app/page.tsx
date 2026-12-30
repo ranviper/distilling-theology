@@ -206,6 +206,7 @@ export default async function HomePage() {
                 alt=""
                 width={640}
                 height={640}
+                unoptimized
                 className="aspect-square h-auto w-full max-w-sm justify-self-end object-cover"
               />
             </div>
