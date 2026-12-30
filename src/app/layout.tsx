@@ -44,7 +44,6 @@ export const metadata: Metadata = {
     images: [{ url: "/brand/cover.jpg", width: 3000, height: 3000, alt: "Distilling Theology" }],
     type: "website",
   },
-  icons: { icon: "/brand/cover.jpg" },
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

@@ -30,7 +30,7 @@ SiteGround runs this as a Node.js project, which is included on GrowBig, GoGeek,
 3. Import the Git repository for this project, or upload a zip of the source (not `node_modules` or `.next`). Framework preset: Next.js. Node 22 if it is offered. Build command: `npm run build`. That build uses webpack, because SiteGround blocks the helper process Turbopack starts while compiling CSS. Start command: `npm start`. The start script listens on SiteGround's `PORT`.
 4. Add environment variables: `STUDIO_PASSWORD`, and `INSTAGRAM_ACCESS_TOKEN` only if you have one.
 5. Open the temporary domain SiteGround gives the project. Play an episode, open a YouTube video, and sign in to `/studio`.
-6. When that looks right, point `distillingtheology.com` at the Node.js project from the Client Area. SiteGround keeps the free SSL certificate on the domain. In Site Tools, force HTTPS. The public URL does not change. The studio cookie is marked secure only when the request arrives as HTTPS.
+6. When that looks right, point `distillingtheology.com` at the Node.js project from the Client Area. SiteGround keeps the free SSL certificate on the domain. In the Node.js project's Site Tools, open Security and turn on HTTPS Enforce for `distillingtheology.com` and `www`. The public URL does not change. The studio cookie is marked secure only when the request arrives as HTTPS. Open the site as `https://distillingtheology.com`. A browser labels a plain `http://` visit Not Secure.
 7. After the domain serves this app, remove the WordPress installation so `wp-login` and `xmlrpc.php` are gone. Do that only after the backup is in hand and the new site is answering on the real domain.
 
 Email on the domain can stay. It is separate from the website files.
