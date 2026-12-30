@@ -27,7 +27,7 @@ SiteGround runs this as a Node.js project, which is included on GrowBig, GoGeek,
 
 1. In SiteGround, export a full backup of the current WordPress site and download it. Keep that backup.
 2. Client Area → Websites → Node.js Projects → New Project.
-3. Import the Git repository for this project, or upload a zip of the source (not `node_modules` or `.next`). Framework preset: Next.js. Node 22 if it is offered. Build command: `npm run build`. Start command: `npm start`. The start script listens on SiteGround's `PORT`.
+3. Import the Git repository for this project, or upload a zip of the source (not `node_modules` or `.next`). Framework preset: Next.js. Node 22 if it is offered. Build command: `npm run build`. That build uses webpack, because SiteGround blocks the helper process Turbopack starts while compiling CSS. Start command: `npm start`. The start script listens on SiteGround's `PORT`.
 4. Add environment variables: `STUDIO_PASSWORD`, and `INSTAGRAM_ACCESS_TOKEN` only if you have one.
 5. Open the temporary domain SiteGround gives the project. Play an episode, open a YouTube video, and sign in to `/studio`.
 6. When that looks right, point `distillingtheology.com` at the Node.js project from the Client Area. SiteGround keeps the free SSL certificate on the domain. In Site Tools, force HTTPS. The public URL does not change. The studio cookie is marked secure only when the request arrives as HTTPS.
